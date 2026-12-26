@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cutoff": "04:00 (UTC+8)",
-  "generated_at": "2026-12-25 15:19:01 (UTC+8)",
+  "generated_at": "2026-12-26 14:56:05 (UTC+8)",
   "top_n": 5,
   "counts": {
     "open_sleep_log_issues": 3,
